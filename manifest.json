@@ -1,8 +1,7 @@
 {
- "name": "Simulador de Movimentos BM",
+ "name": "Simulador de Drone BM · Teste",
  "short_name": "Simulador BM",
  "start_url": "./",
- "scope": "./",
  "display": "fullscreen",
  "orientation": "landscape",
  "background_color": "#0b0f12",
@@ -16,8 +15,7 @@
   {
    "src": "icon-512.png",
    "sizes": "512x512",
-   "type": "image/png",
-   "purpose": "any maskable"
+   "type": "image/png"
   }
  ]
 }
